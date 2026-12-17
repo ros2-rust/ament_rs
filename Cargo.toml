@@ -23,4 +23,4 @@ maintenance = { status = "actively-developed" }
 
 [dev-dependencies]
 assert_fs = "1"
-itertools = "0.15"
+itertools = "0.16"
